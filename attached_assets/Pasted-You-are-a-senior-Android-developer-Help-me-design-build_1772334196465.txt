@@ -1,0 +1,101 @@
+You are a senior Android developer.
+
+Help me design, build, and deploy a production-ready Android app (targeting Android 16, latest SDK) for personal income and expense tracking.
+
+APP REQUIREMENTS:
+
+1. Tech Stack:
+- Language: Kotlin
+- Architecture: MVVM
+- UI: Jetpack Compose
+- Local Database: Room
+- Charts: MPAndroidChart or a modern Compose-compatible chart library
+- Export: Ability to export data to Excel (.xlsx format) using Apache POI or similar
+- Dependency Injection: Hilt
+- Navigation: Jetpack Navigation Compose
+
+2. Core Features:
+
+A. Income Management:
+- Add income entries with:
+  - Amount
+  - Category (e.g., Salary, Gift, Business, Other)
+  - Date
+  - Notes
+  - Tags (multiple tags allowed)
+- Categories must be dynamic (user can create, edit, delete)
+
+B. Expense Management:
+- Add expense entries with:
+  - Amount
+  - Category (e.g., Food, Grocery, Fuel, Gift, Travel, etc.)
+  - Payment Mode (Cash, Credit Card, UPI, Bank Transfer, etc.)
+  - Date
+  - Notes
+  - Tags (multiple tags allowed)
+- Categories must be dynamic
+- Payment modes must be dynamic
+
+C. Tagging System:
+- Users can create custom tags
+- Entries can have multiple tags
+- Filter by tags in reporting screen
+
+D. Reporting Dashboard:
+- Tab with:
+  - Total income
+  - Total expenses
+  - Net balance
+  - Pie chart by category
+  - Bar chart by month
+  - Filter by:
+    - Date range
+    - Category
+    - Payment mode
+    - Tags
+
+E. Data Export:
+- Export all or filtered data to Excel (.xlsx)
+- Excel file should have separate sheets:
+  - Income
+  - Expenses
+  - Summary
+- Allow user to save or share file
+
+F. Database Design:
+Design proper Room entities and relations:
+- IncomeEntity
+- ExpenseEntity
+- CategoryEntity
+- PaymentModeEntity
+- TagEntity
+- CrossRef tables for many-to-many relationships
+
+G. UI Structure:
+Bottom navigation with:
+- Home
+- Add Entry
+- Reports
+- Settings
+
+H. Settings:
+- Manage Categories
+- Manage Payment Modes
+- Manage Tags
+- Backup & Export
+
+3. Additional Requirements:
+- Use clean architecture principles
+- Provide folder structure
+- Provide full Room schema
+- Provide ViewModels
+- Provide sample Compose UI screens
+- Provide Excel export implementation
+- Provide step-by-step instructions to build and deploy APK on Android 16 device
+- Include required permissions
+
+Generate:
+- Full project structure
+- Key Kotlin files
+- Gradle dependencies
+- Clear deployment instructions
