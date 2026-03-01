@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "Wealthly",
-    "slug": "wealthly",
+    "name": "My Ex Tracker",
+    "slug": "myextracker",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "wealthly",
+    "scheme": "myextracker",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "splash": {
@@ -15,10 +15,10 @@
     },
     "ios": {
       "supportsTablet": false,
-      "bundleIdentifier": "com.wealthly"
+      "bundleIdentifier": "com.myextracker.app"
     },
     "android": {
-      "package": "com.wealthly",
+      "package": "com.myextracker.app",
       "adaptiveIcon": {
         "backgroundColor": "#0A1628",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
