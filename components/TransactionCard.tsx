@@ -12,7 +12,7 @@ interface Props {
 }
 
 function formatAmount(amount: number) {
-  return amount.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  return amount.toLocaleString("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 }
 
 function formatDate(dateStr: string) {
@@ -75,7 +75,7 @@ export function TransactionCard({ transaction, onPress }: Props) {
           ) : null}
         </View>
         <Text style={[styles.amount, { color: amountColor, fontFamily: "DMSans_700Bold" }]}>
-          {isIncome ? "+" : "-"}${formatAmount(transaction.amount)}
+          {isIncome ? "+" : "-"}₹{formatAmount(transaction.amount)}
         </Text>
       </Pressable>
     </Animated.View>

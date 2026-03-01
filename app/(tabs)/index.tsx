@@ -96,7 +96,7 @@ export default function HomeScreen() {
                 Income
               </Text>
               <Text style={[styles.monthStatValue, { color: theme.income, fontFamily: "DMSans_700Bold" }]}>
-                +${thisMonthStats.income.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
+                +₹{thisMonthStats.income.toLocaleString("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
               </Text>
             </View>
             <View style={[styles.monthDivider, { backgroundColor: theme.separator }]} />
@@ -105,7 +105,7 @@ export default function HomeScreen() {
                 Expenses
               </Text>
               <Text style={[styles.monthStatValue, { color: theme.expense, fontFamily: "DMSans_700Bold" }]}>
-                -${thisMonthStats.expense.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
+                -₹{thisMonthStats.expense.toLocaleString("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
               </Text>
             </View>
             <View style={[styles.monthDivider, { backgroundColor: theme.separator }]} />

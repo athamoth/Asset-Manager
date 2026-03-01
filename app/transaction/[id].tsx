@@ -102,7 +102,7 @@ export default function TransactionDetailScreen() {
             </Text>
           </View>
           <Text style={[styles.heroAmount, { color: amountColor, fontFamily: "DMSans_700Bold" }]}>
-            {isIncome ? "+" : "-"}${transaction.amount.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
+            {isIncome ? "+" : "-"}₹{transaction.amount.toLocaleString("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
           </Text>
           <Text style={[styles.heroDate, { color: theme.textSecondary, fontFamily: "DMSans_400Regular" }]}>
             {formatDate(transaction.date)}

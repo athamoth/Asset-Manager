@@ -29,8 +29,8 @@ function getStartDate(period: ReportPeriod): Date {
 }
 
 function formatCurrency(n: number) {
-  if (n >= 1000) return `$${(n / 1000).toFixed(1)}k`;
-  return `$${n.toFixed(0)}`;
+  if (n >= 1000) return `₹${(n / 1000).toFixed(1)}k`;
+  return `₹${n.toFixed(0)}`;
 }
 
 const PIE_COLORS = ["#00C896", "#5B8DEF", "#FF7675", "#FDCB6E", "#A29BFE", "#FD79A8", "#00CEC9", "#FF9F43", "#74B9FF", "#55EFC4"];
@@ -264,14 +264,14 @@ export default function ReportsScreen() {
             <Feather name="arrow-down-left" size={16} color={theme.income} />
             <Text style={[styles.summaryLabel, { color: theme.income, fontFamily: "DMSans_400Regular" }]}>Income</Text>
             <Text style={[styles.summaryValue, { color: theme.income, fontFamily: "DMSans_700Bold" }]}>
-              ${totals.income.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
+              ₹{totals.income.toLocaleString("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
             </Text>
           </View>
           <View style={[styles.summaryCard, { backgroundColor: isDark ? "rgba(255,92,92,0.12)" : "rgba(217,64,64,0.1)", borderColor: theme.expense }]}>
             <Feather name="arrow-up-right" size={16} color={theme.expense} />
             <Text style={[styles.summaryLabel, { color: theme.expense, fontFamily: "DMSans_400Regular" }]}>Expenses</Text>
             <Text style={[styles.summaryValue, { color: theme.expense, fontFamily: "DMSans_700Bold" }]}>
-              ${totals.expense.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
+              ₹{totals.expense.toLocaleString("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
             </Text>
           </View>
         </View>
@@ -314,7 +314,7 @@ export default function ReportsScreen() {
                       {d.label}
                     </Text>
                     <Text style={[styles.legendValue, { color: theme.text, fontFamily: "DMSans_700Bold" }]}>
-                      ${d.value.toFixed(0)}
+                      ₹{d.value.toFixed(0)}
                     </Text>
                   </View>
                 ))}

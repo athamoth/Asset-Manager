@@ -11,7 +11,7 @@ interface Props {
 }
 
 function formatAmount(n: number) {
-  return n.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  return n.toLocaleString("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 }
 
 export function BalanceCard({ balance, income, expense }: Props) {
@@ -28,7 +28,7 @@ export function BalanceCard({ balance, income, expense }: Props) {
     >
       <Text style={[styles.label, { fontFamily: "DMSans_400Regular" }]}>Total Balance</Text>
       <Text style={[styles.balance, { fontFamily: "DMSans_700Bold" }]}>
-        ${formatAmount(balance)}
+        ₹{formatAmount(balance)}
       </Text>
       <View style={styles.divider} />
       <View style={styles.row}>
@@ -39,7 +39,7 @@ export function BalanceCard({ balance, income, expense }: Props) {
           <View>
             <Text style={[styles.statLabel, { fontFamily: "DMSans_400Regular" }]}>Income</Text>
             <Text style={[styles.statValue, { color: "#00C896", fontFamily: "DMSans_700Bold" }]}>
-              ${formatAmount(income)}
+              ₹{formatAmount(income)}
             </Text>
           </View>
         </View>
@@ -51,7 +51,7 @@ export function BalanceCard({ balance, income, expense }: Props) {
           <View>
             <Text style={[styles.statLabel, { fontFamily: "DMSans_400Regular" }]}>Expenses</Text>
             <Text style={[styles.statValue, { color: "#FF5C5C", fontFamily: "DMSans_700Bold" }]}>
-              ${formatAmount(expense)}
+              ₹{formatAmount(expense)}
             </Text>
           </View>
         </View>

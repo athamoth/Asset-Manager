@@ -143,7 +143,7 @@ export default function AddEntryScreen() {
             Amount
           </Text>
           <View style={styles.amountRow}>
-            <Text style={[styles.currencySign, { color: theme.textSecondary, fontFamily: "DMSans_700Bold" }]}>$</Text>
+            <Text style={[styles.currencySign, { color: theme.textSecondary, fontFamily: "DMSans_700Bold" }]}>₹</Text>
             <TextInput
               value={amount}
               onChangeText={v => setAmount(v.replace(/[^0-9.]/g, ""))}
